@@ -1,34 +1,41 @@
 {
-  "habits": [
-    {
-      "id": 1,
-      "name": "Kunlik 10 bet kitob o'qish",
-      "icon": "📚",
-      "createdAt": "2025-11-15",
-      "history": [
-        {"date": "2025-11-18", "completed": true},
-        {"date": "2025-11-19", "completed": true},
-        {"date": "2025-11-20", "completed": true},
-        {"date": "2025-11-21", "completed": true}
-      ]
-    },
-    {
-      "id": 2,
-      "name": "Ertalab meditatsiya",
-      "icon": "🧘",
-      "createdAt": "2025-11-10",
-      "history": [
-        {"date": "2025-11-21", "completed": true}
-      ]
-    }
-  ],
-  "achievements": [
-    {
-      "id": 101,
-      "name": "3 Kunli Harbiy",
-      "badge": "Bronze",
-      "dateAchieved": "2025-11-20",
-      "description": "Odat: \"Kunlik 10 bet kitob o'qish\" bo'yicha 3 kunlik ketma-ketlikni bajardingiz!"
-    }
-  ]
+  "name": "habit-tracker-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "start-api": "json-server --watch db.json --port 5000",
+    "start": "concurrently \"npm run dev\" \"npm run start-api\""
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.10.1",
+    "@tanstack/react-query": "^5.90.10",
+    "framer-motion": "^11.3.17",
+    "json-server": "^1.0.0-beta.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-redux": "^9.2.0",
+    "react-icons": "^5.3.0",
+    "recharts": "^2.12.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "concurrently": "^8.2.2",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "tailwindcss": "^4.1.17",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.46.4",
+    "vite": "^7.2.4"
+  }
 }
