@@ -1,0 +1,31 @@
+{
+  "habits": [
+    {
+      "id": 1,
+      "name": "Kunlik 10 bet kitob o'qish",
+      "icon": "📚",
+      "createdAt": "2025-11-15",
+      "history": [
+        { "date": "2025-11-18", "completed": true },
+        { "date": "2025-11-19", "completed": true },
+        { "date": "2025-11-20", "completed": false }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Ertalab meditatsiya",
+      "icon": "🧘",
+      "createdAt": "2025-11-10",
+      "history": [{ "date": "2025-11-20", "completed": true }]
+    }
+  ],
+  "achievements": [
+    {
+      "id": 101,
+      "name": "Birinchi qadam",
+      "badge": "Bronze",
+      "dateAchieved": "2025-11-18",
+      "description": "3 kun ketma-ket bitta odatni bajardingiz."
+    }
+  ]
+}
