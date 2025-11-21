@@ -6,9 +6,10 @@
       "icon": "📚",
       "createdAt": "2025-11-15",
       "history": [
-        { "date": "2025-11-18", "completed": true },
-        { "date": "2025-11-19", "completed": true },
-        { "date": "2025-11-20", "completed": false }
+        {"date": "2025-11-18", "completed": true},
+        {"date": "2025-11-19", "completed": true},
+        {"date": "2025-11-20", "completed": true},
+        {"date": "2025-11-21", "completed": true}
       ]
     },
     {
@@ -16,16 +17,18 @@
       "name": "Ertalab meditatsiya",
       "icon": "🧘",
       "createdAt": "2025-11-10",
-      "history": [{ "date": "2025-11-20", "completed": true }]
+      "history": [
+        {"date": "2025-11-21", "completed": true}
+      ]
     }
   ],
   "achievements": [
     {
       "id": 101,
-      "name": "Birinchi qadam",
+      "name": "3 Kunli Harbiy",
       "badge": "Bronze",
-      "dateAchieved": "2025-11-18",
-      "description": "3 kun ketma-ket bitta odatni bajardingiz."
+      "dateAchieved": "2025-11-20",
+      "description": "Odat: \"Kunlik 10 bet kitob o'qish\" bo'yicha 3 kunlik ketma-ketlikni bajardingiz!"
     }
   ]
 }
